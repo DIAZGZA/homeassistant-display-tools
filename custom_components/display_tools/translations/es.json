@@ -1,0 +1,110 @@
+{
+  "title": "Display Tools",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuración de Display Tools",
+        "description": "Configura la integración Display Tools.\n\n**URL base** - Déjalo vacío para la detección automática (recomendado). Si es necesario, introduce la URL completa de tu instancia de Home Assistant (p. ej., http://tu-instancia:puerto).",
+        "data": {
+          "base_url": "URL base (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Formato de URL no válido. Debe empezar por http:// o https://"
+    },
+    "abort": {
+      "single_instance_allowed": "Solo se permite una única instancia."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones de Display Tools",
+        "description": "Actualiza los ajustes de Display Tools.\n\n**URL base** - Déjalo vacío para la detección automática (recomendado).\n\nPrioridad de detección actual:\n1. URL configurada por el usuario (si está definida)\n2. Método auxiliar get_url()\n3. URL interna (red local)\n4. URL externa (internet)\n5. Localhost como respaldo",
+        "data": {
+          "base_url": "URL base (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Formato de URL no válido. Debe empezar por http:// o https://"
+    }
+  },
+  "services": {
+    "get_raw_translations": {
+      "name": "Obtener traducciones sin procesar",
+      "description": "Obtiene TODAS las traducciones de un idioma en todas las categorías (devuelve respuesta)",
+      "fields": {
+        "language": {
+          "name": "Idioma",
+          "description": "Código de idioma (p. ej., 'es', 'en', 'de')"
+        }
+      }
+    },
+    "get_translations": {
+      "name": "Obtener traducciones",
+      "description": "Obtiene traducciones para una categoría específica y claves opcionales (devuelve respuesta)",
+      "fields": {
+        "language": {
+          "name": "Idioma",
+          "description": "Código de idioma (p. ej., 'es', 'en', 'de')"
+        },
+        "category": {
+          "name": "Categoría",
+          "description": "Categoría de traducción"
+        },
+        "keys": {
+          "name": "Claves de traducción",
+          "description": "Lista de claves de traducción específicas (opcional)"
+        }
+      }
+    },
+    "get_translations_esphome": {
+      "name": "Obtener traducciones para ESPHome",
+      "description": "Obtiene traducciones y actualiza el sensor para el acceso desde ESPHome",
+      "fields": {
+        "language": {
+          "name": "Idioma",
+          "description": "Código de idioma (p. ej., 'es', 'en', 'de')"
+        },
+        "category": {
+          "name": "Categoría",
+          "description": "Categoría de traducción"
+        },
+        "keys": {
+          "name": "Claves de traducción",
+          "description": "Lista de claves de traducción específicas (opcional)"
+        }
+      }
+    },
+    "save_media_cover": {
+      "name": "Guardar carátula multimedia",
+      "description": "Descarga y procesa la imagen de portada del reproductor multimedia. Usa la detección automática de URL o la URL base configurada por el usuario.",
+      "fields": {
+        "entity_id": {
+          "name": "ID de entidad",
+          "description": "ID de entidad del reproductor multimedia"
+        },
+        "size": {
+          "name": "Tamaño",
+          "description": "Ajuste preestablecido de tamaño de imagen (pequeño: 120x120, grande: 160x160)"
+        }
+      }
+    },
+    "get_forecasts": {
+      "name": "Obtener pronósticos del tiempo",
+      "description": "Obtiene los pronósticos meteorológicos y actualiza el sensor para el acceso desde ESPHome",
+      "fields": {
+        "entity_id": {
+          "name": "ID de entidad",
+          "description": "ID de entidad meteorológica"
+        },
+        "type": {
+          "name": "Tipo de pronóstico",
+          "description": "Tipo de pronóstico (diario o por horas)"
+        }
+      }
+    }
+  }
+}
