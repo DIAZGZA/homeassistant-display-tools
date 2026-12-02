@@ -4,7 +4,7 @@ get_raw_translations:
   fields:
     language:
       name: Language
-      description: Language code (e.g., 'ru', 'en', 'de')
+      description: Language code (e.g., 'ru', 'en', 'es', 'de')
       required: true
       example: "ru"
       selector:
@@ -16,7 +16,7 @@ get_translations:
   fields:
     language:
       name: Language
-      description: Language code (e.g., 'ru', 'en', 'de')
+      description: Language code (e.g., 'ru', 'en', 'es', 'de')
       required: true
       example: "ru"
       selector:
@@ -59,7 +59,7 @@ get_translations_esphome:
   fields:
     language:
       name: Language
-      description: Language code (e.g., 'ru', 'en', 'de')
+      description: Language code (e.g., 'ru', 'en', 'es', 'de')
       required: true
       example: "ru"
       selector:
