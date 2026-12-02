@@ -38,7 +38,7 @@
       "fields": {
         "language": {
           "name": "Language",
-          "description": "Language code (e.g., 'ru', 'en', 'de')"
+          "description": "Language code (e.g., 'ru', 'en', 'es', 'de')"
         }
       }
     },
@@ -48,7 +48,7 @@
       "fields": {
         "language": {
           "name": "Language",
-          "description": "Language code (e.g., 'ru', 'en', 'de')"
+          "description": "Language code (e.g., 'ru', 'en', 'es', 'de')"
         },
         "category": {
           "name": "Category",
@@ -66,7 +66,7 @@
       "fields": {
         "language": {
           "name": "Language",
-          "description": "Language code (e.g., 'ru', 'en', 'de')"
+          "description": "Language code (e.g., 'ru', 'en', 'es', 'de')"
         },
         "category": {
           "name": "Category",
