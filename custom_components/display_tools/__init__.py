@@ -158,7 +158,7 @@ async def _fetch_translations_for_category(hass: HomeAssistant, language: str, c
     
     Args:
         hass: Home Assistant instance
-        language (str): Language code (e.g., 'ru', 'en')
+        language (str): Language code (e.g., 'ru', 'es', 'en')
         category (str): Translation category (e.g., 'state', 'entity_component')
         
     Returns:
